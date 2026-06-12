@@ -57,7 +57,7 @@ namespace DNDMSAccessRememberPass
 
             // openFileDialog
             this.openFileDialog.Filter = "Microsoft Access Files (*.mdb)|*.mdb|All Files (*.*)|*.*";
-            this.openFileDialog.Title = "Access PassView";
+            this.openFileDialog.Title = "DND MS Access 2000-2003 password restore";
 
             // frmAccessPassView
             this.ClientSize = new System.Drawing.Size(434, 208);
@@ -68,7 +68,7 @@ namespace DNDMSAccessRememberPass
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.StartPosition = FormStartPosition.CenterScreen;
-            this.Text = "Access PassView";
+            this.Text = "DND MS Access 2000-2003 password restore";
             this.ResumeLayout(false);
             this.PerformLayout();
         }
